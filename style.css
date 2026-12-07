@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    text-decoration: none;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo img {
+    width: 30px;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btns a {
+    color: black;
+}
+
+.btns button {
+    padding: 7px 15px;
+    background-color: black;
+    color: white;
+}
+
+@media (max-width:800px) {
+    header {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width:650px) {
+
+    .logo {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+main {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px 20px;
+
+}
+
+.right img {
+    width: 500px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left h1 {
+    font-size: 50px;
+}
+
+.inputEl {
+    width: 350px;
+    background-color: red;
+    position: relative;
+}
+
+.inputEl input {
+    width: 100%;
+    padding: 5px;
+}
+
+.inputEl button {
+    position: absolute;
+    right: 0;
+    height: 100%;
+    padding: 0 15px;
+    background-color: black;
+    color: white;
+}
+
+.left-imgs img {
+    padding-top: 50px;
+}
+
+.left-imgs {
+    display: flex;
+    gap: 30px;
+}
+
+@media (max-width:600px) {
+    .right img {
+        width: 300px;
+    }
+
+    .left h1 {
+        font-size: 40px;
+    }
+}
+
+.prices {
+    width: 100%;
+    height: auto;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.price-card {
+    width: 300px;
+    height: 400px;
+    border: 2px solid black;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.price-card2{
+    display: flex;
+    gap: 15px;
+}
+
+.value {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.price-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.price-card button {
+    width: 100%;
+    padding: 5px;
+    background-color: black;
+    color: white;
+}
+
+.price-card:hover{
+   background-color: black;
+    color: white;
+}
+.price-card button:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+.iq{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.big{
+    padding-right: 200px;
+}
+.big button{
+  padding: 4px 8px;
+  background-color: white;
+}
+.big h1{
+    font-size: 50px;
+}
+.big ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.list3{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.stat{
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+}
+.textlar{
+    padding-top: 20px;
+}
+.ff button{
+    padding: 4px 6px;
+    background-color: white;
+}
+.ff h1{
+    font-size: 50px;
+    color: #151515;
+}
+.rasmi img{
+   width: 450px;
+   height: 700px;
+}
+body{
+    background-color: #F1F1F1;
+}
+.list4{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.hammasi1{
+    text-align: right;
+    padding-right: 150px;
+}
+.img2 img{
+    width: 400px;
+   
+    padding-left: 100px;
+}
+.hammasi1 h1{
+  font-size: 40px;
+}
+.hammasi1 button{
+    padding: 3px 8px;
+    background-color: white;
+}
+
+
+
+
+
